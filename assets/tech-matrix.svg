@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Nguyen Bao Huy — Tech Stack Matrix">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="100%" stop-color="#101622" />
+    </linearGradient>
+    <linearGradient id="gradGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5A0" />
+      <stop offset="100%" stop-color="#00D9F5" />
+    </linearGradient>
+    <linearGradient id="gradBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" />
+      <stop offset="100%" stop-color="#A371F7" />
+    </linearGradient>
+    <linearGradient id="gradAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7DF1E" />
+      <stop offset="100%" stop-color="#FF7B72" />
+    </linearGradient>
+    <filter id="dotGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="panelClip">
+      <rect x="1.5" y="1.5" width="997" height="337" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .hdr    { font-size: 12px; font-weight: 700; fill: #00F5A0; letter-spacing: 0.8px; }
+    .sub    { font-size: 11px; fill: #8B949E; }
+    .cat    { font-size: 12px; font-weight: 700; letter-spacing: 0.6px; }
+    .chip-t { font-size: 12.5px; font-weight: 600; fill: #E6EDF3; }
+    .chip-m { font-size: 11px; fill: #8B949E; }
+    .tag    { font-size: 10px; fill: #6E7681; }
+    .pulse  { animation: p 2.4s ease-in-out infinite; }
+    @keyframes p {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <g clip-path="url(#panelClip)">
+    <rect x="0" y="0" width="1000" height="340" fill="url(#bgCard)" />
+
+    <!-- Header Bar -->
+    <rect x="0" y="0" width="1000" height="40" fill="#161B22" />
+    <line x1="0" y1="40" x2="1000" y2="40" stroke="#30363D" stroke-width="1" />
+    <circle cx="22" cy="20" r="4" fill="#00F5A0" filter="url(#dotGlow)" class="pulse" />
+    <text x="38" y="24" class="mono hdr">BTOP :: TECH_STACK_MATRIX</text>
+    <text x="976" y="24" text-anchor="end" class="mono sub">12 modules loaded · 0 errors</text>
+
+    <!-- COLUMN 1: LANGUAGES (Left) -->
+    <g transform="translate(24, 60)">
+      <rect x="0" y="0" width="386" height="258" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+      <rect x="0" y="0" width="386" height="3.5" rx="1.5" fill="url(#gradGreen)" />
+      <text x="18" y="30" class="mono cat" fill="#00F5A0">▸ ./LANGUAGES</text>
+      <text x="368" y="30" text-anchor="end" class="mono sub">[7]</text>
+
+      <!-- Row 1 -->
+      <rect x="18" y="48" width="168" height="40" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="34" cy="68" r="4.5" fill="#3776AB" />
+      <text x="48" y="72" class="mono chip-t">Python</text>
+      <text x="174" y="72" text-anchor="end" class="mono tag">PY</text>
+
+      <rect x="200" y="48" width="168" height="40" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="216" cy="68" r="4.5" fill="#239120" />
+      <text x="230" y="72" class="mono chip-t">C#</text>
+      <text x="356" y="72" text-anchor="end" class="mono tag">.NET</text>
+
+      <!-- Row 2 -->
+      <rect x="18" y="98" width="168" height="40" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="34" cy="118" r="4.5" fill="#00599C" />
+      <text x="48" y="122" class="mono chip-t">C++</text>
+      <text x="174" y="122" text-anchor="end" class="mono tag">ALGO</text>
+
+      <rect x="200" y="98" width="168" height="40" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="216" cy="118" r="4.5" fill="#F7DF1E" />
+      <text x="230" y="122" class="mono chip-t">JavaScript</text>
+      <text x="356" y="122" text-anchor="end" class="mono tag">JS</text>
+
+      <!-- Row 3 -->
+      <rect x="18" y="148" width="168" height="40" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="34" cy="168" r="4.5" fill="#E34F26" />
+      <text x="48" y="172" class="mono chip-t">HTML5</text>
+      <text x="174" y="172" text-anchor="end" class="mono tag">UI</text>
+
+      <rect x="200" y="148" width="168" height="40" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="216" cy="168" r="4.5" fill="#1572B6" />
+      <text x="230" y="172" class="mono chip-t">CSS3</text>
+      <text x="356" y="172" text-anchor="end" class="mono tag">CSS</text>
+
+      <!-- Row 4 (Full width SQL) -->
+      <rect x="18" y="198" width="350" height="42" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="34" cy="219" r="4.5" fill="#4479A1" />
+      <text x="48" y="223" class="mono chip-t">SQL / Relational Databases</text>
+      <text x="356" y="223" text-anchor="end" class="mono tag">DATA</text>
+    </g>
+
+    <!-- COLUMN 2: AI TRACK (Middle) -->
+    <g transform="translate(430, 60)">
+      <rect x="0" y="0" width="272" height="258" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+      <rect x="0" y="0" width="272" height="3.5" rx="1.5" fill="url(#gradBlue)" />
+      <text x="18" y="30" class="mono cat" fill="#58A6FF">▸ ./AI_TRACK</text>
+      <text x="254" y="30" text-anchor="end" class="mono sub">[2]</text>
+
+      <!-- AI Researcher -->
+      <rect x="18" y="48" width="236" height="88" rx="8" fill="#161B22" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="34" cy="70" r="4.5" fill="#58A6FF" filter="url(#dotGlow)" class="pulse" />
+      <text x="48" y="74" class="mono chip-t">AI Researcher</text>
+      <text x="34" y="98" class="mono chip-m">Model exploration, papers</text>
+      <text x="34" y="118" class="mono chip-m">&amp; experimental ML systems</text>
+
+      <!-- AI Engineer -->
+      <rect x="18" y="148" width="236" height="92" rx="8" fill="#161B22" stroke="#00F5A0" stroke-opacity="0.45" stroke-width="1" />
+      <circle cx="34" cy="170" r="4.5" fill="#00F5A0" filter="url(#dotGlow)" class="pulse" />
+      <text x="48" y="174" class="mono chip-t">AI Engineer</text>
+      <text x="34" y="198" class="mono chip-m">Building &amp; deploying</text>
+      <text x="34" y="216" class="mono chip-m">production AI pipelines</text>
+      <rect x="34" y="226" width="204" height="5" rx="2.5" fill="#0D1117" />
+      <rect x="34" y="226" width="168" height="5" rx="2.5" fill="url(#gradGreen)" />
+    </g>
+
+    <!-- COLUMN 3: TOOLS & DEVOPS (Right) -->
+    <g transform="translate(722, 60)">
+      <rect x="0" y="0" width="254" height="258" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+      <rect x="0" y="0" width="254" height="3.5" rx="1.5" fill="url(#gradAmber)" />
+      <text x="18" y="30" class="mono cat" fill="#FF7B72">▸ ./TOOLS_DEVOPS</text>
+      <text x="236" y="30" text-anchor="end" class="mono sub">[3]</text>
+
+      <!-- Git -->
+      <rect x="18" y="48" width="218" height="56" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="34" cy="69" r="4.5" fill="#F05032" />
+      <text x="48" y="73" class="mono chip-t">Git &amp; GitHub</text>
+      <text x="48" y="92" class="mono chip-m">Version Control &amp; CI</text>
+
+      <!-- Docker -->
+      <rect x="18" y="116" width="218" height="56" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="34" cy="137" r="4.5" fill="#2496ED" />
+      <text x="48" y="141" class="mono chip-t">Docker</text>
+      <text x="48" y="160" class="mono chip-m">Containers &amp; Deploy</text>
+
+      <!-- Postman -->
+      <rect x="18" y="184" width="218" height="56" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1" />
+      <circle cx="34" cy="205" r="4.5" fill="#FF6C37" />
+      <text x="48" y="209" class="mono chip-t">Postman</text>
+      <text x="48" y="228" class="mono chip-m">API Testing &amp; Debug</text>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="997" height="337" rx="12" ry="12" fill="none" stroke="#30363D" stroke-width="1.5" />
+</svg>
