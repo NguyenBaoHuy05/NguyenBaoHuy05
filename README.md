@@ -19,24 +19,24 @@
 
 ---
 
-### `huy@hcmue:~$ neofetch --profile`
+### 
 
 ```text
-         /\                 huy@hcmue
-        /  \                --------------------------------------------------
-       / /\ \               Name        : Nguyen Bao Huy (Bao Huy)
-      / /  \ \              Education   : 4rd-Year Student @ HCMUE
-     / /____\ \             Location    : Ho Chi Minh City, Vietnam (UTC+7)
-    / ________ \            Role        : AI Researcher & AI Engineer
-   / /        \ \           Focus       : AI Research · AI Engineering · Software Dev
-  /_/          \_\          Portfolio   : https://www.huynb.io.vn/
+   ██╗      ██╗             huy - hcmue
+   ██║      ██║             --------------------------------------------------
+   ██║      ██║             Name        : Nguyen Bao Huy (Bao Huy)
+   ███████████║             Education   : 4th-Year Student @ HCMUE
+   ██╔══════██║             Location    : Ho Chi Minh City, Vietnam (UTC+7)
+   ██║      ██║             Role        : AI Researcher & AI Engineer
+   ██║      ██║             Focus       : AI Research · AI Engineering · Software Dev
+   ╚═╝      ╚═╝             Portfolio   : https://www.huynb.io.vn/
                             Contact     : huynb.it.work@gmail.com
    ● ● ● ● ● ● ● ●          Status      : Researching & engineering intelligent systems
 ```
 
 ---
 
-### `huy@hcmue:~$ btop --skills`
+###
 
 <div align="center">
   <img src="./assets/tech-matrix.svg" alt="Nguyen Bao Huy — Tech Stack Matrix" width="100%" />
@@ -44,7 +44,7 @@
 
 ---
 
-### `huy@hcmue:~$ git log --analytics --graph`
+### 
 
 <div align="center">
   <img height="168" src="https://github-stats-extended.vercel.app/api?username=NguyenBaoHuy05&show_icons=true&bg_color=0D1117&title_color=00F5A0&icon_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=10" alt="GitHub Stats" />

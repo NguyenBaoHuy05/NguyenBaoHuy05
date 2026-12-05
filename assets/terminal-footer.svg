@@ -1,18 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 112" width="1000" height="112" role="img" aria-label="Terminal Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 76" width="1000" height="76" role="img" aria-label="Contact Footer">
   <defs>
-    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090D14" />
-      <stop offset="50%" stop-color="#0D1117" />
-      <stop offset="100%" stop-color="#090D14" />
-    </linearGradient>
-    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.1" />
-      <stop offset="35%" stop-color="#00F5A0" stop-opacity="0.9" />
-      <stop offset="65%" stop-color="#00D9F5" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.1" />
-    </linearGradient>
     <clipPath id="fClip">
-      <rect x="1.5" y="1.5" width="997" height="109" rx="12" ry="12" />
+      <rect x="1.5" y="1.5" width="997" height="73" rx="10" ry="10" />
     </clipPath>
   </defs>
 
@@ -20,47 +9,18 @@
     .mono {
       font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'Fira Code', Consolas, 'Liberation Mono', Menlo, monospace;
     }
-    .cmd { font-size: 13px; fill: #E6EDF3; }
-    .usr { font-size: 13px; font-weight: 700; fill: #00F5A0; }
-    .dim { font-size: 11px; fill: #8B949E; }
-    .wave1 {
-      stroke-dasharray: 500;
-      stroke-dashoffset: 500;
-      animation: flow 5s linear infinite;
-    }
-    .cur {
-      fill: #00F5A0;
-      animation: blk 1s steps(2, start) infinite;
-    }
-    @keyframes flow {
-      0%   { stroke-dashoffset: 500; }
-      100% { stroke-dashoffset: -500; }
-    }
-    @keyframes blk {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
+    .main { font-size: 13px; fill: #E6EDF3; }
+    .acc  { font-size: 13px; font-weight: 700; fill: #00F5A0; }
+    .dim  { font-size: 11px; fill: #8B949E; }
   </style>
 
   <g clip-path="url(#fClip)">
-    <rect x="0" y="0" width="1000" height="112" fill="url(#fBg)" />
-
-    <!-- Animated Signal Wave (clear separation from text) -->
-    <path d="M 0 68 Q 125 50 250 68 T 500 68 T 750 68 T 1000 68"
-          fill="none" stroke="url(#waveStroke)" stroke-width="2" opacity="0.24" />
-    <path d="M 0 68 Q 125 50 250 68 T 500 68 T 750 68 T 1000 68"
-          fill="none" stroke="url(#waveStroke)" stroke-width="2.2" class="wave1" />
-
-    <!-- Command Line with Inline Blinking Cursor (Never Overlaps!) -->
-    <text x="500" y="36" text-anchor="middle" class="mono">
-      <tspan class="usr">huy@hcmue</tspan><tspan fill="#6E7681">:~$ </tspan><tspan class="cmd">echo "Thanks for visiting!" &amp;&amp; exit 0 </tspan><tspan class="cur">█</tspan>
+    <rect x="0" y="0" width="1000" height="76" fill="#0D1117" />
+    <text x="500" y="32" text-anchor="middle" class="mono">
+      <tspan class="main">Open to AI Research &amp; AI Engineering opportunities  ·  </tspan><tspan class="acc">www.huynb.io.vn</tspan>
     </text>
-
-    <!-- Bottom Metadata -->
-    <text x="28" y="96" class="mono dim">SESSION: CLOSED (0)</text>
-    <text x="500" y="96" text-anchor="middle" class="mono dim">CRAFTED BY NGUYEN BAO HUY · HCMUE</text>
-    <text x="972" y="96" text-anchor="end" class="mono dim">UTC+7 · VIETNAM</text>
+    <text x="500" y="56" text-anchor="middle" class="mono dim">huynb.it.work@gmail.com  ·  Ho Chi Minh City, Vietnam (UTC+7)</text>
   </g>
 
-  <rect x="1.5" y="1.5" width="997" height="109" rx="12" ry="12" fill="none" stroke="#30363D" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="997" height="73" rx="10" ry="10" fill="none" stroke="#30363D" stroke-width="1.5" />
 </svg>
